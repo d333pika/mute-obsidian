@@ -1,0 +1,9 @@
+{
+	"id": "obsidian-mute",
+	"name": "Mute",
+	"version": "1.0.0",
+	"minAppVersion": "1.0.0",
+	"description": "Mute audio/video embeds and suppress notification pop-ups with a single toggle.",
+	"author": "You",
+	"isDesktopOnly": false
+}

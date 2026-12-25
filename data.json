@@ -1,0 +1,12 @@
+{
+	"isMuted": true,
+	"muteAudio": true,
+	"muteNotices": true,
+	"showUnmuteNotice": true,
+	"showStatusBar": true,
+	"muteIframesByUnload": true,
+	"mutedIframeHosts": [
+		"tumblr.com",
+		"pinterest.com"
+	]
+}
