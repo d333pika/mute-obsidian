@@ -1,10 +1,10 @@
 /* Suppress Notice toasts when mute mode is active */
-body.is-obsidian-muted .notice-container {
-	display: none !important;
+html body.is-obsidian-muted div.notice-container {
+	display: none;
 }
 
 /* Status bar indicator when muted */
-.status-bar-item.mute-status-active {
+.status-bar .status-bar-item.mute-status-active {
 	color: var(--text-error);
 	font-weight: 600;
 }
