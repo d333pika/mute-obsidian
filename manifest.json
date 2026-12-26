@@ -2,7 +2,7 @@
 	"id": "mute-audio",
 	"name": "Mute",
 	"version": "1.1.1",
-	"minAppVersion": "1.0.0",
+	"minAppVersion": "1.1.1",
 	"description": "Audio Off/On; Mute audio/video embeds and suppress notification pop-ups with a single toggle.",
 	"author": "You",
 	"isDesktopOnly": false
